@@ -98,7 +98,15 @@ function DownloadModal({
       return
     }
 
-    window.open(targetVersion.files[0].url, '_blank')
+    const file = targetVersion.files[0]
+
+    if (!file) {
+      toast.error("Couldn't find a matching file to download.")
+
+      return
+    }
+
+    window.open(file.url, '_blank')
     onClose()
   }
 
@@ -106,6 +114,7 @@ function DownloadModal({
     <Box minWidth="40vw">
       <ModalHeader
         icon="tabler:download"
+        namespace={false}
         title={t('projectDetails.downloadModal.title', { name })}
         onClose={onClose}
       />
@@ -114,7 +123,7 @@ function DownloadModal({
           <Stack>
             <ListboxInput
               icon="tabler:device-gamepad"
-              label={t('projectDetails.downloadModal.gameVersion')}
+              label="projectDetails.downloadModal.gameVersion"
               renderContent={() => <>{selectedVersion}</>}
               value={selectedVersion}
               onChange={value => {
@@ -129,7 +138,7 @@ function DownloadModal({
             {platformOptions.length > 0 && (
               <ListboxInput
                 icon="tabler:device-desktop"
-                label={t('projectDetails.downloadModal.platform')}
+                label="projectDetails.downloadModal.platform"
                 renderContent={() => (
                   <>
                     {selectedPlatform ? (
@@ -167,7 +176,7 @@ function DownloadModal({
               mt="lg"
               onClick={download}
             >
-              {t('projectDetails.downloadModal.download')}
+              projectDetails.downloadModal.download
             </Button>
           </Stack>
         )}

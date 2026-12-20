@@ -8,11 +8,13 @@ export function getIcon(
 
   if (!key) return ''
 
-  return Object.fromEntries(
-    Object.values(iconRegistry)
-      .map(e => Object.entries(e))
-      .flat()
-  )[key]
+  return (
+    Object.fromEntries(
+      Object.values(iconRegistry)
+        .map(e => Object.entries(e))
+        .flat()
+    )[key] ?? ''
+  )
 }
 
 export function getKey(

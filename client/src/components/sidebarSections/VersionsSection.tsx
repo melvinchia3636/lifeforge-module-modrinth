@@ -27,7 +27,7 @@ function VersionsSection({
     <>
       <SidebarTitle label="Game Versions" />
 
-      <Scrollbar autoHeight autoHeightMin="300px">
+      <Scrollbar autoHeight autoHeightMax="300px">
         <WithQueryData contract={forgeAPI.gameVersions.list}>
           {versions => (
             <>

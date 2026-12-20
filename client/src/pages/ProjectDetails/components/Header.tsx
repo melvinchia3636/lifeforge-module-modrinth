@@ -1,7 +1,6 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 
 import { usePromiseLoading } from '@lifeforge/api'
-import { useModuleTranslation } from '@lifeforge/localization'
 import {
   Bordered,
   Box,
@@ -31,7 +30,6 @@ function Header({
   getKey: (key: string) => string | undefined
 }) {
   const queryClient = useQueryClient()
-  const { t } = useModuleTranslation()
   const { open } = useModalStore()
 
   const isFavouriteQuery = useQuery(
@@ -133,7 +131,7 @@ function Header({
             variant={isFavouriteQuery.data ? 'plain' : 'secondary'}
             onClick={handleToggleFavourite}
           >
-            {isFavouriteQuery.data && t('buttons.favourited')}
+            {isFavouriteQuery.data && 'favourited'}
           </Button>
         </Flex>
       </Flex>

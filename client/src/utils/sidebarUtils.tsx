@@ -22,7 +22,7 @@ export default function constructSidebar(
             <GeneralSection
               key={key}
               hasNegation={hasNegation}
-              icons={icons[key]}
+              icons={icons[key] ?? {}}
               name={key}
               selectedItem={filters[key]}
               updateFilter={filters.updateFilter}
