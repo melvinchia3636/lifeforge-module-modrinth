@@ -49,7 +49,7 @@ function GalleryViewItem({
             alt={`${entry.title} featured`}
             aspectRatio="16/9"
             bg={{ base: 'bg-200', dark: colorWithOpacity('bg-800', '70%') }}
-            fallback="tabler:photo"
+            fallbackIcon="tabler:photo"
             fit="cover"
             overflow="hidden"
             src={targetImg}

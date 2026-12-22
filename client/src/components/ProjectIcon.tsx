@@ -32,7 +32,7 @@ function ProjectIcon({
     >
       <Image
         alt=""
-        fallback="simple-icons:modrinth"
+        fallbackIcon="simple-icons:modrinth"
         fit="cover"
         height="100%"
         src={iconUrl ?? undefined}

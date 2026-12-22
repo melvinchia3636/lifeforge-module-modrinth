@@ -37,7 +37,7 @@ function CreatorSection({ hasOrganization }: { hasOrganization: boolean }) {
               <Flex align="center" gap="sm" mb="md">
                 <Image
                   alt={`${data.name} icon`}
-                  fallback="simple-icons:modrinth"
+                  fallbackIcon="simple-icons:modrinth"
                   fit="cover"
                   height="2.5em"
                   r="md"
@@ -95,7 +95,7 @@ function CreatorSection({ hasOrganization }: { hasOrganization: boolean }) {
                   <Flex key={member.user.id} align="center" gap="sm">
                     <Image
                       alt={`${member.user.username} avatar`}
-                      fallback="tabler:user"
+                      fallbackIcon="tabler:user"
                       fit="cover"
                       height="2.5em"
                       r="md"
