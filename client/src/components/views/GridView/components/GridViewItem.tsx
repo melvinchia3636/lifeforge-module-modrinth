@@ -23,7 +23,7 @@ function GridViewItem({
     <Card
       isInteractive
       onClick={() =>
-        navigate(`/melvinchia3636--modrinth/project/${entry.slug}`)
+        navigate(`/melvinchia3636___modrinth/project/${entry.slug}`)
       }
     >
       <Flex align="start" gap="md">

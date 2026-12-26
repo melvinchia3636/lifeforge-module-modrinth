@@ -112,7 +112,7 @@ function ProjectDetails() {
       dataQuery.isError &&
       dataQuery.error.message.toLowerCase().includes('not found')
     ) {
-      navigate('/modrinth', { replace: true })
+      navigate('/melvinchia3636___modrinth', { replace: true })
       toast.error(t('projectDetails.projectNotFound'))
     }
   }, [dataQuery.isError, dataQuery.error, navigate, t])

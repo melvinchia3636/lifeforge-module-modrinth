@@ -34,7 +34,7 @@ function GalleryViewItem({
       gap="md"
       p="none"
       onClick={() => {
-        navigate(`/melvinchia3636--modrinth/project/${entry.slug}`)
+        navigate(`/melvinchia3636___modrinth/project/${entry.slug}`)
       }}
     >
       {(() => {

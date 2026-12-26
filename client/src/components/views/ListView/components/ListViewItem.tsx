@@ -29,7 +29,7 @@ function ListViewItem({
       direction={{ base: 'column', md: 'row' }}
       gap="md"
       onClick={() =>
-        navigate(`/melvinchia3636--modrinth/project/${entry.slug}`)
+        navigate(`/melvinchia3636___modrinth/project/${entry.slug}`)
       }
     >
       <ProjectIcon height="8em" iconUrl={entry.icon_url} width="8em" />
